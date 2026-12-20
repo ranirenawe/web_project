@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9eaff;
+  --color-brand-600: #1d5fbf;
+  --color-brand-700: #174c99;
+  --color-brand-900: #0f2f5e;
+  --font-sans: "Rubik", "Assistant", "Segoe UI", "DejaVu Sans", Arial, sans-serif;
+}
